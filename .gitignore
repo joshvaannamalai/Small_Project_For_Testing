@@ -1,0 +1,36 @@
+# .NET
+bin/
+obj/
+*.user
+*.suo
+*.cache
+.vs/
+
+# SQLite databases
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
+# Downloaded media
+downloads/
+backend/YoutubeDownloader.Api/downloads/
+
+# Node / Frontend
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+*.local
+
+# Env & logs
+.env
+.env.*
+!.env.example
+logs/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
